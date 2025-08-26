@@ -32,7 +32,8 @@ A MERN stack full-stack food ordering application connecting customers with auth
 - npm or yarn
 - MongoDB database (local or Atlas)
 
-### Installation
 
-1. Clone the repo:
+YOU CAN CHECK IT ON NETIFLY
+https://aditya1111.netlify.app/
+
 
